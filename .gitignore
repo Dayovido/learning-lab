@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+01-linux-shell/practice/
+02-git-practice/conflict-sandbox/
+05-deep-learning-eurosat/data/
+*.pt
+.env
+.DS_Store

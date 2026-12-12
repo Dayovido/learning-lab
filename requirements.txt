@@ -1,0 +1,7 @@
+numpy
+pandas
+matplotlib
+pytest
+scikit-learn
+# track 05 (large): torch torchvision
+# track 03 extension: rasterio jupyter
